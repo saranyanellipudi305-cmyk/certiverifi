@@ -1,0 +1,5 @@
+{
+  "name": "Certi Verifier",
+  "description": "An AI-powered system for detecting forged certificates, utilizing blockchain for immutable verification and Gemini AI for document analysis.",
+  "requestFramePermissions": []
+}
